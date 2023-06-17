@@ -7,12 +7,12 @@
 * **Pedido** - contém os produtos que o cliente deseja comprar
 * **Cozinha** - local em que os itens do pedido serão preparados
 * **Categoria** - Tipo de produto, que pode ser lanche, acompanhamento, bebida ou sobremesa.
-* **Combo** - Combinado que o cliente pode comprar composto por Lanche, Acompanhemento, Bebida e Sobremesa.
-* **Lanche** - Produto normalmente composto por pão, queijo, proteína, vegetais, molhos ou outros ingredientes.
-* **Acompanhamento** - Produto que geralmente acompanha o lanche e que pode ser consumido anteriormente ou junto com o mesmo, como batata frita, anéis de cebola, nuggets, etc.
-* **Bebida** - Produto para beber como suco, água, cerveja, refrigerante.
-* **Sobremesa** - Produto doce, geralmente consumido após o lanche, como tortas, brownies, sundae, etc.
-* **Opcional** - Itens que podem ser adicionados ou removidos nos produtos adicionados ao pedido, faz parte da personalização. Por exemplo: Bacon extra no lanche, batata com cheddar, bebida sem gelo, lanche sem molho. Podem ter custo ou não.
+* **Combo** - combinado que o cliente pode comprar composto por Lanche, Acompanhemento, Bebida e Sobremesa.
+* **Lanche** - produto normalmente composto por pão, queijo, proteína, vegetais, molhos ou outros ingredientes.
+* **Acompanhamento** - produto que geralmente acompanha o lanche e que pode ser consumido anteriormente ou junto com o mesmo, como batata frita, anéis de cebola, nuggets, etc.
+* **Bebida** - produto para beber como suco, água, cerveja, refrigerante.
+* **Sobremesa** - produto doce, geralmente consumido após o lanche, como tortas, brownies, sundae, etc.
+* **Opcional** - itens que podem ser adicionados ou removidos nos produtos adicionados ao pedido, faz parte da personalização. Por exemplo: Bacon extra no lanche, batata com cheddar, bebida sem gelo, lanche sem molho. Podem ter custo ou não.
 
 ## Mapeamento de domínios
 
