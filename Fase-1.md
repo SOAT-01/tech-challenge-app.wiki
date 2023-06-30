@@ -4,9 +4,10 @@
 
 * **Cliente** - pessoa que faz o pedido para o atendente
 * **Atendente** - pessoa que anota e direciona o pedido do cliente par a cozinha
+* **Produto** - item comercializado pela lanchonete, podendo ser classificado pelas categorias.
+* **Categoria** - categoria de produto, que pode ser: lanche, acompanhamento, bebida ou sobremesa.
 * **Pedido** - contém os produtos que o cliente deseja comprar
 * **Cozinha** - local em que os itens do pedido serão preparados
-* **Categoria** - Tipo de produto, que pode ser lanche, acompanhamento, bebida ou sobremesa.
 * **Combo** - combinado que o cliente pode comprar composto por Lanche, Acompanhemento, Bebida e Sobremesa.
 * **Lanche** - produto normalmente composto por pão, queijo, proteína, vegetais, molhos ou outros ingredientes.
 * **Acompanhamento** - produto que geralmente acompanha o lanche e que pode ser consumido anteriormente ou junto com o mesmo, como batata frita, anéis de cebola, nuggets, etc.
