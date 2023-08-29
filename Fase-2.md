@@ -1,4 +1,4 @@
-# Arquitetura
+# Arquitetura Kubernetes
 Os arquivos necessários se encontram na pasta /k8s. A arquitetura do cluster Kubernetes segue o diagrama a seguir:
 
 ![Arquitetura Kubernetes](https://i.imgur.com/TwoGoGO.jpg)
