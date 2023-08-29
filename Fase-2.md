@@ -47,6 +47,7 @@ Nesse caso é preciso editar o arquivo _pv.yaml_, passando o caminho da máquina
 Depois de subir o banco, executar o deployment do App e do Load Balancer
 
 `kubectl apply -f app-deployment.yaml`
+
 `kubectl apply -f load-balancer-service.yaml`
 
 O deployment está com 2 replicas (opcionalmente podendo ser escalável via HPA, explicação a seguir), e o Load Balancer está configurado para subir na porta 80, para ver o endereço de execução, rodar o comando:
