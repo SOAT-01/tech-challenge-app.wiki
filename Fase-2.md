@@ -28,9 +28,13 @@ Nesse caso só é necessário subir o Pod do Mongo e o Service.
 `kubectl apply -f mongodb-pod.yaml`
 
 
-`kubectl apply -f mongodb-service`
+`kubectl apply -f mongodb-service.yaml`
 
 O service do banco está configurado como um NodePort para ser acessível via algum _client _externo (Compass, Studio 3T, etc).
+
+(Opcional) O job a seguir insere uma carga pequena de clientes e produtos
+
+`kubectl apply -f import-job.yaml`
 
 ### 2.1 Com Volume Persistido
 Nesse caso é preciso editar o arquivo _pv.yaml_, passando o caminho da máquina no _hostPath_. Depois é preciso executar os arquivos nessa ordem:
@@ -42,6 +46,11 @@ Nesse caso é preciso editar o arquivo _pv.yaml_, passando o caminho da máquina
 `kubectl apply -f mongodb-pod-pvc.yaml`
 
 `kubectl apply -f mongodb-service`
+
+(Opcional)
+
+ `kubectl apply -f import-job.yaml`
+
 
 ## App e Load Balancer
 Depois de subir o banco, executar o deployment do App e do Load Balancer
