@@ -30,7 +30,7 @@ Nesse caso só é necessário subir o Pod do Mongo e o Service.
 
 `kubectl apply -f mongodb-service.yaml`
 
-O service do banco está configurado como um NodePort para ser acessível via algum _client _externo (Compass, Studio 3T, etc).
+O service do banco está configurado como um NodePort para ser acessível via algum client externo (Compass, Studio 3T, etc).
 
 (Opcional) O job a seguir insere uma carga pequena de clientes e produtos
 
