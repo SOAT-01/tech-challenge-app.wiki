@@ -45,7 +45,7 @@ Nesse caso é preciso editar o arquivo _pv.yaml_, passando o caminho da máquina
 
 `kubectl apply -f mongodb-pod-pvc.yaml`
 
-`kubectl apply -f mongodb-service`
+`kubectl apply -f mongodb-service.yaml`
 
 (Opcional)
 
