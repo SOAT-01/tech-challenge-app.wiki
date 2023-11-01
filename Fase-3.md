@@ -2,7 +2,7 @@
 Os desenhos abaixo ilustram a visão macro dos fluxos de autenticação (por CPF) e autorização da aplicação.
 
 ## Autenticação
-![Autenticação](https://i.imgur.com/LAU3L8t.png)
+![Autenticação](https://i.imgur.com/2lmjmIi.png)
 
 Um agente externo (via site web/app) faz a identificação por CPF e a função lambda faz a autenticação se o cliente existe na base. Em caso positivo, gera o token a ser usado nas demais rotas.
 
