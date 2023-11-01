@@ -1,7 +1,7 @@
 # Arquitetura Kubernetes
 Os arquivos necessários se encontram na pasta /k8s. A arquitetura do cluster Kubernetes segue o diagrama a seguir:
 
-![Arquitetura Kubernetes](https://i.imgur.com/OQqJvFJ.jpg)
+![Arquitetura Kubernetes](https://i.imgur.com/beqs6FJ.png)
 
 Nesse modelo, o banco de dados é ilustrado como um elemento apartado, podendo ser acoplado individualmente (através de uma entidade isolada), mas há dentro do repositório uma estrutura em Pod com uma imagem do banco de dados. Dessa forma, há diversas combinações possíveis a serem executadas com os arquivos da pasta /k8s, as explicações encontram-se a seguir.
 
