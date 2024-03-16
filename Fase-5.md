@@ -8,4 +8,4 @@ Para a Fase 5, a aplicação anterior foi modificada aplicando o padrão de SAGA
 
 O fluxo de vida de um pedido criado no sistema segue o diagrama abaixo:
 
-![fase5-fluxo drawio](https://github.com/SOAT-01/tech-challenge-app/assets/15642927/fd128b6b-45eb-48d0-8a64-41100d76eacf)
+![fase5-v2-fluxo drawio](https://github.com/SOAT-01/tech-challenge-app/assets/15642927/03bd5b00-d40b-4657-b07a-530b4f4fbd8d)
